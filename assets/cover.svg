@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Customer Churn Predictor">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Customer Churn Predictor">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0F151C"/>
@@ -26,19 +26,19 @@
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#2D3B4C" stroke-opacity="0.25" stroke-width="0.75"/>
     </pattern>
     <clipPath id="clip">
-      <rect width="1200" height="280" rx="14"/>
+      <rect width="1200" height="300" rx="14"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#clip)">
-    <rect width="1200" height="280" fill="url(#bg)"/>
-    <rect width="1200" height="280" fill="url(#grid)"/>
-    <rect width="1200" height="280" fill="url(#gb)"/>
-    <rect width="1200" height="280" fill="url(#gv)"/>
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <rect width="1200" height="300" fill="url(#gb)"/>
+    <rect width="1200" height="300" fill="url(#gv)"/>
     <rect width="1200" height="2" fill="url(#rule)"/>
 
     <!-- Abstract conceptual sigmoid / decision curve motif (clearly decorative, not data) -->
-    <g transform="translate(760, 42)">
+    <g transform="translate(760, 52)">
       <rect x="0" y="0" width="380" height="196" rx="12" fill="#131A22" fill-opacity="0.82" stroke="#2D3B4C" stroke-width="1"/>
       <text x="20" y="26" fill="#9AA8B8" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="10" letter-spacing="1">INFERENCE PIPELINE · CONCEPTUAL</text>
 
@@ -60,7 +60,7 @@
     </g>
 
     <!-- Left typography -->
-    <g transform="translate(60, 0)">
+    <g transform="translate(60, 10)">
       <rect x="0" y="54" width="166" height="23" rx="11.5" fill="#1B2430" stroke="#2D3B4C" stroke-width="1"/>
       <circle cx="14" cy="65.5" r="3" fill="#7FA8F5"/>
       <text x="24" y="69.5" fill="#7FA8F5" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="10" letter-spacing="1.1">APPLIED ML · WEB APP</text>
@@ -75,6 +75,6 @@
       <text x="0" y="242" fill="#6F8094" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="12">Python  ·  scikit-learn  ·  pandas  ·  Streamlit</text>
     </g>
 
-    <rect x="0.5" y="0.5" width="1199" height="279" rx="13.5" fill="none" stroke="#2D3B4C" stroke-width="1"/>
+    <rect x="0.5" y="0.5" width="1199" height="299" rx="13.5" fill="none" stroke="#2D3B4C" stroke-width="1"/>
   </g>
 </svg>
