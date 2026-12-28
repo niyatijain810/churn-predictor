@@ -1,36 +1,31 @@
 <div align="center">
-  <img src="./assets/cover.svg" alt="Customer Churn Predictor Banner" width="100%" />
+  <img src="./assets/hero/churn-hero.gif" alt="Customer Churn Predictor — Animated Inference Scan" width="100%" />
 
   <br />
 
-  <img src="https://img.shields.io/badge/Python-3.x-7FA8F5?style=flat-square&labelColor=1B2430" alt="Python" />
-  <img src="https://img.shields.io/badge/Streamlit-Web%20App-B7A1F0?style=flat-square&labelColor=1B2430" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/scikit--learn-Random%20Forest-7FA8F5?style=flat-square&labelColor=1B2430" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/pandas-Data%20Handling-9AA8B8?style=flat-square&labelColor=1B2430" alt="pandas" />
+  <img src="https://img.shields.io/badge/Python-3.x-00E5FF?style=for-the-badge&labelColor=0B0D14" alt="Python" />&nbsp;
+  <img src="https://img.shields.io/badge/Streamlit-Web%20App-FF2A6D?style=for-the-badge&labelColor=0B0D14" alt="Streamlit" />&nbsp;
+  <img src="https://img.shields.io/badge/scikit--learn-Random%20Forest-FCEE0A?style=for-the-badge&labelColor=0B0D14" alt="scikit-learn" />&nbsp;
+  <img src="https://img.shields.io/badge/pandas-Data-7B2CFF?style=for-the-badge&labelColor=0B0D14" alt="pandas" />
 </div>
 
 <br />
+
+<img src="./assets/animations/div-churn.gif" alt="Wave divider" width="100%" />
 
 An interactive **Streamlit** application that predicts whether a travel/airline customer is likely to churn or stay using a pre-trained **Random Forest** classifier (`model.pkl`). Built as a B.Tech Gen AI coursework project.
 
 ---
 
-## Problem & Approach
+## Inference Pipeline
 
-Customer retention teams need a fast way to estimate churn risk from basic engagement signals. This app wraps a pickled scikit-learn Random Forest model behind a clean two-column web form so users can adjust customer attributes, view the predicted class and probability, inspect the exact encoded input DataFrame, and see a brief retention recommendation.
-
-```mermaid
-flowchart LR
-    U["Customer Inputs\n(6 features via Streamlit)"] --> E["Categorical Encoding\n(encode_inputs)"]
-    E --> M["Random Forest Model\n(model.pkl)"]
-    M --> O["Churn / Retention Label\n+ Class Probability"]
-```
+<img src="./assets/diagrams/inference-flow.svg" alt="Streamlit inference pipeline" width="100%" />
 
 ---
 
 ## Input Features & Encoding
 
-Exact features and encodings expected by `encode_inputs()` in [`app.py`](./app.py):
+Exact features and encodings from `encode_inputs()` in [`app.py`](./app.py):
 
 | Feature Column | UI Control | Values / Encoding |
 | --- | --- | --- |
@@ -48,20 +43,13 @@ Exact features and encodings expected by `encode_inputs()` in [`app.py`](./app.p
 ```bash
 git clone https://github.com/niyatijain810/churn-predictor.git
 cd churn-predictor
-
 python -m venv .venv
-# Windows (PowerShell):
-.venv\Scripts\Activate.ps1
-# macOS / Linux:
-# source .venv/bin/activate
-
+.venv\Scripts\Activate.ps1   # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Then open the local URL printed by Streamlit (typically `http://localhost:8501`).
-
-> **Dependency Note:** `requirements.txt` currently includes `scikit-plot`, `matplotlib`, and `seaborn` alongside `streamlit`, `pandas`, `numpy`, and `scikit-learn`. Only `streamlit`, `pandas`, and `numpy` (plus `scikit-learn` to unpickle `model.pkl`) are required to run `app.py`. If `scikit-plot` fails on newer Python/SciPy environments, install the minimal runtime packages directly:
+> **Dependency Note:** `requirements.txt` lists `scikit-plot`, `matplotlib`, and `seaborn` alongside `streamlit`, `pandas`, `numpy`, and `scikit-learn`. Only `streamlit`, `pandas`, `numpy` (and `scikit-learn` to unpickle `model.pkl`) are needed at runtime:
 > ```bash
 > pip install streamlit pandas numpy scikit-learn
 > ```
@@ -71,29 +59,20 @@ Then open the local URL printed by Streamlit (typically `http://localhost:8501`)
 ## Repository Contents
 
 ```text
-.
 ├── app.py              # Streamlit UI, encoding logic, and model inference
 ├── model.pkl           # Serialized Random Forest model (1.3 MB)
 ├── requirements.txt    # Python dependencies
-├── assets/
-│   └── cover.svg       # Project header banner
+├── assets/             # Cyberfunk hero GIF, wave divider, SVG diagram
 └── README.md
 ```
 
----
-
 ## Limitations & Roadmap
-
-This repository currently contains the inference app and serialized model only — no training script, dataset citation, or benchmark metrics are committed.
-
-- [ ] Add the model training script/notebook and document the dataset source
-- [ ] Record reproducible evaluation metrics (accuracy, precision/recall, ROC-AUC, confusion matrix)
-- [ ] Pin the exact `scikit-learn` version compatible with `model.pkl` and trim unused packages from `requirements.txt`
+- [ ] Add model training script/notebook and cite dataset source
+- [ ] Record reproducible evaluation metrics (accuracy, precision/recall, ROC-AUC)
+- [ ] Pin `scikit-learn` version and trim unused dependencies from `requirements.txt`
 - [ ] Add a real screenshot of the running Streamlit app
-- [ ] Add a `.gitignore` and project `LICENSE` file
+- [ ] Add `.gitignore` and project `LICENSE` (currently unlicensed — all rights reserved by default)
 
----
-
-## License
-
-No license file is currently specified in this repository. All rights are reserved by default until a license is added.
+<div align="center">
+  <sub>Part of <a href="https://github.com/niyatijain810">@niyatijain810</a> — Cyberfunk Developer Identity</sub>
+</div>
