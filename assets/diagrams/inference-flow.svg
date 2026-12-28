@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 156" width="960" height="156" role="img" aria-label="Customer Churn Inference Flow">
+  <polygon points="0,12 12,0 960,0 960,144 948,156 0,156" fill="#050609" stroke="#252B40" stroke-width="1"/>
+  <text x="26" y="28" fill="#00E5FF" font-family="'Cascadia Mono',monospace" font-size="11" letter-spacing="1.8">PIPELINE // 推論フロー  —  STREAMLIT INFERENCE ARCHITECTURE</text>
+  <polygon points="26,52 34,44 228,44 228,124 220,132 26,132" fill="#0B0D14" stroke="#00E5FF" stroke-width="1.3"/>
+  <text x="40" y="70" fill="#00E5FF" font-family="'Cascadia Mono',monospace" font-size="10">01 // INPUT UI</text>
+  <text x="40" y="96" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="16" font-weight="700">Streamlit Form</text>
+  <text x="40" y="118" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">6 customer features</text>
+  <line x1="228" y1="88" x2="262" y2="88" stroke="#00E5FF" stroke-width="2"/><polygon points="262,82 272,88 262,94" fill="#00E5FF"/>
+
+  <polygon points="274,52 282,44 468,44 468,124 460,132 274,132" fill="#0B0D14" stroke="#7B2CFF" stroke-width="1.3"/>
+  <text x="288" y="70" fill="#7B2CFF" font-family="'Cascadia Mono',monospace" font-size="10">02 // TRANSFORM</text>
+  <text x="288" y="96" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="16" font-weight="700">encode_inputs()</text>
+  <text x="288" y="118" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">Ordinal / binary maps</text>
+  <line x1="468" y1="88" x2="502" y2="88" stroke="#FCEE0A" stroke-width="2"/><polygon points="502,82 512,88 502,94" fill="#FCEE0A"/>
+
+  <polygon points="514,52 522,44 708,44 708,124 700,132 514,132" fill="#0B0D14" stroke="#FCEE0A" stroke-width="1.3"/>
+  <text x="528" y="70" fill="#FCEE0A" font-family="'Cascadia Mono',monospace" font-size="10">03 // CLASSIFIER</text>
+  <text x="528" y="96" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="16" font-weight="700">Random Forest</text>
+  <text x="528" y="118" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">model.pkl (1.3 MB)</text>
+  <line x1="708" y1="88" x2="742" y2="88" stroke="#FF2A6D" stroke-width="2"/><polygon points="742,82 752,88 742,94" fill="#FF2A6D"/>
+
+  <polygon points="754,52 762,44 934,44 934,124 926,132 754,132" fill="#0B0D14" stroke="#FF2A6D" stroke-width="1.3"/>
+  <text x="768" y="70" fill="#FF2A6D" font-family="'Cascadia Mono',monospace" font-size="10">04 // OUTPUT</text>
+  <text x="768" y="96" fill="#F5F5F5" font-family="'Bahnschrift',sans-serif" font-size="16" font-weight="700">Risk &amp; Proba</text>
+  <text x="768" y="118" fill="#A0A0A0" font-family="'Consolas',monospace" font-size="10">Churn / Stay + tip</text>
+</svg>
